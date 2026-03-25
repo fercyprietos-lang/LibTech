@@ -1,0 +1,191 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== Body ===== */
+body {
+  background: linear-gradient(135deg, #d9ecff, #e8d9ff); /* light blue → light purple */
+  line-height: 1.6;
+  color: #333;
+}
+
+/* ===== Header ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: linear-gradient(to right, #7fb3ff, #b799ff);
+  color: white;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+header .logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+/* ===== Logo Image ===== */
+.logo img {
+  width: 120px;
+  height: auto;
+  border-radius: 12px;
+  border: 3px solid #cbb2ff;
+  padding: 5px;
+  background: linear-gradient(to right, #cbb2ff, #a3d8f4);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.logo img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+/* ===== Navigation ===== */
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #c9e0ff;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(to right, #cfe6ff, #e5d6ff);
+  color: #333;
+}
+
+.hero h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.2em;
+  margin-bottom: 30px;
+}
+
+.hero .btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: linear-gradient(to right, #7fb3ff, #b799ff);
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.hero .btn:hover {
+  background: linear-gradient(to right, #5fa0ff, #9c7bff);
+}
+
+/* ===== Services Table ===== */
+.services-table {
+  width: 90%;
+  margin: 2rem auto;
+  border-collapse: collapse;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.services-table thead {
+  background: linear-gradient(to right, #cbb2ff, #a3d8f4);
+  color: #fff;
+}
+
+.services-table th {
+  padding: 1rem;
+  text-align: left;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+}
+
+.services-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.services-table tbody tr:nth-child(even) {
+  background-color: #f0f8ff;
+}
+
+.services-table tbody tr:nth-child(odd) {
+  background-color: #f9f5ff;
+}
+
+.services-table tbody tr:hover {
+  background-color: #e6f0ff;
+  transition: background-color 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .services-table {
+    font-size: 0.9rem;
+  }
+  .services-table th, .services-table td {
+    padding: 0.7rem;
+  }
+}
+
+/* ===== Main Container ===== */
+.container {
+  width: 80%;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.container h1 {
+  color: #6a5acd;
+  margin-bottom: 30px;
+}
+
+.container h2 {
+  background: linear-gradient(to right, #cfe6ff, #e5d6ff);
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 30px;
+  color: #4a3fb3;
+  text-align: left;
+}
+
+.container p {
+  margin: 15px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+/* ===== Footer ===== */
+footer, .footer {
+  background: linear-gradient(to right, #7fb3ff, #b799ff);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}

@@ -1,0 +1,108 @@
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Body ===== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #d9ecff, #e8d9ff);
+    line-height: 1.6;
+    color: #333;
+}
+
+/* ===== Header ===== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: linear-gradient(to right, #7fb3ff, #b799ff);
+    color: white;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+header nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Resources Section ===== */
+.resources-section {
+    width: 80%;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.resources-section h1 {
+    color: #6a5acd;
+    margin-bottom: 15px;
+}
+
+.resources-section p {
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+/* ===== Resource Cards Container ===== */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    justify-items: center;
+}
+
+/* ===== Individual Subject Cards ===== */
+.subject-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    background: linear-gradient(135deg, #bfe4ff, #e3ccff);
+    color: #4a3fb3;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 25px 20px;
+    border-radius: 12px;
+    width: 200px;
+    height: 150px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Hover effect for cards */
+.subject-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    color: #fff;
+    background: linear-gradient(135deg, #8fcfff, #c29cff);
+}
+
+/* ===== Footer ===== */
+footer {
+    text-align: center;
+    background: linear-gradient(to right, #7fb3ff, #b799ff);
+    color: white;
+    padding: 15px;
+    margin-top: 40px;
+}

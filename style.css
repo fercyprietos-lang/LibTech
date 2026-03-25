@@ -1,0 +1,407 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Body ===== */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #d9ecff, #e8d9ff); /* light blue → light purple */
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== Header ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: linear-gradient(to right, #7fb3ff, #b799ff); /* light blue → light purple */
+  color: white;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+header .logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+/* ===== Navigation ===== */
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #c9e0ff; /* lighter blue hover */
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(to right, #cfe6ff, #e5d6ff); /* soft blue → purple */
+  color: #333;
+}
+
+.hero h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.2em;
+  margin-bottom: 30px;
+}
+
+.hero .btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: linear-gradient(to right, #7fb3ff, #b799ff);
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.hero .btn:hover {
+  background: linear-gradient(to right, #5fa0ff, #9c7bff);
+}
+
+/* ===== Main container ===== */
+.container {
+  width: 75%;
+  margin: 40px auto;
+  background: #f5f7ff; /* very light blue */
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Titles */
+.container h1 {
+  color: #6a5acd; /* purple */
+  margin-bottom: 15px;
+}
+
+.container h2 {
+  margin-top: 25px;
+  color: #5f9cff; /* blue */
+}
+
+/* Paragraphs */
+.container p {
+  margin: 15px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+/* Images */
+.container img {
+  margin: 20px 0;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Links */
+.container a {
+  color: #6a5acd;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease, background 0.3s ease;
+}
+
+.container a:hover {
+  color: white;
+  background: linear-gradient(to right, #7fb3ff, #b799ff);
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+/* Footer */
+footer, .footer {
+  background: linear-gradient(to right, #7fb3ff, #b799ff);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f0f8ff; /* very light blue background */
+    color: #333;
+}
+
+/* Navigation bar */
+.nav {
+    background: #9370db; /* light purple */
+    padding: 10px 0;
+}
+
+.nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.nav ul li a:hover {
+    color: #add8e6; /* light blue hover */
+}
+
+/* Main content container */
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #ffffff;
+    border: 2px solid #add8e6; /* light blue border */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(147, 112, 219, 0.2); /* subtle purple shadow */
+}
+
+.container h1 {
+    color: #4b0082; /* deep purple for contrast */
+    text-align: center;
+}
+
+.container img {
+    display: block;
+    max-width: 100%;
+    margin: 20px auto;
+    border-radius: 6px;
+    border: 3px solid #9370db; /* purple border around image */
+}
+
+.container p {
+    line-height: 1.6;
+    font-size: 16px;
+    text-align: justify;
+}
+
+/* Read More link */
+.container a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 15px;
+    background: #add8e6; /* light blue button */
+    color: #4b0082;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.container a:hover {
+    background: #9370db; /* light purple hover */
+    color: #fff;
+}
+
+/* Back to E-Book link */
+a[href="E-books.html"] {
+    display: block;
+    text-align: center;
+    margin: 20px auto;
+    padding: 12px;
+    width: 200px;
+    background: #9370db; /* purple button */
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+a[href="E-books.html"]:hover {
+    background: #add8e6; /* light blue hover */
+    color: #4b0082;
+}
+
+/* Footer */
+.footer {
+    background: #add8e6; /* light blue footer */
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    color: #4b0082;
+    font-weight: bold;
+}
+
+/* ===== Reset default spacing ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== Body ===== */
+body {
+  background: linear-gradient(135deg, #d9ecff, #e8d9ff); /* light blue → light purple */
+  line-height: 1.6;
+  color: #333;
+}
+
+/* ===== Navigation bar ===== */
+.nav {
+  background: linear-gradient(to right, #7fb3ff, #b799ff);
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+.nav ul {
+  list-style: none;
+}
+
+.nav ul li {
+  display: inline-block;
+  margin: 0 20px;
+}
+
+.nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.nav ul li a:hover {
+  color: #c9e0ff; /* lighter hover */
+  text-decoration: underline;
+}
+
+/* ===== Main container ===== */
+.container {
+  width: 80%;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* Main title */
+.container h1 {
+  text-align: center;
+  color: #6a5acd;
+  margin-bottom: 30px;
+}
+
+/* Section headings */
+.container h2 {
+  background: linear-gradient(to right, #cfe6ff, #e5d6ff);
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 30px;
+  color: #4a3fb3;
+  text-align: left;
+}
+
+/* ===== Grid list for journals/articles ===== */
+.container ol {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  margin-top: 15px;
+  list-style: none;
+  padding: 0;
+}
+
+.container li {
+  background: #f8f9ff;
+  border: 2px solid #d9d9ff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.container li:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== Links / Buttons ===== */
+.container a {
+  display: inline-block;
+  background: linear-gradient(135deg, #bfe4ff, #e3ccff);
+  color: #4a3fb3;
+  padding: 8px 15px;
+  margin-top: 5px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  border: 1px solid #cbb6ff;
+  transition: 0.3s ease;
+}
+
+.container a:hover {
+  background: linear-gradient(135deg, #a6d8ff, #d5b3ff);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* ===== Footer ===== */
+.footer {
+  background: linear-gradient(to right, #7fb3ff, #b799ff);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+
+/* Base: mobile */
+body {
+  font-size: 16px;
+  margin: 0;
+}
+
+/* Tablet and up */
+@media (min-width: 768px) {
+  body {
+    font-size: 18px;
+  }
+}
+
+/* Desktop and up */
+@media (min-width: 1024px) {
+  body {
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,134 @@
+/* ===== Reset default spacing ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Body ===== */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #d9ecff, #e8d9ff); /* light blue → light purple */
+  line-height: 1.6;
+  color: #333;
+  min-height: 100vh; /* ensures footer placement */
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== Navigation bar ===== */
+.nav {
+  background: linear-gradient(to right, #7fb3ff, #b799ff);
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+.nav ul {
+  list-style: none;
+}
+
+.nav ul li {
+  display: inline-block;
+  margin: 0 20px;
+}
+
+.nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.nav ul li a:hover {
+  color: #c9e0ff; /* lighter blue hover */
+  text-decoration: underline;
+}
+
+/* ===== Main container ===== */
+.container {
+  width: 55%;              /* smaller width */
+  max-width: 650px;        /* limit size */
+  margin: 40px auto 20px auto; /* space below for button */
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Headings */
+.container h1 {
+  color: #6a5acd; /* purple */
+  margin-bottom: 15px;
+}
+
+.container p {
+  margin: 15px 0;
+  font-size: 15px;
+  color: #333;
+}
+
+/* Image styling */
+.container img {
+  max-width: 140px; /* smaller image */
+  height: auto;
+  margin: 20px auto;
+  border-radius: 8px;
+  display: block;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* ===== Buttons inside container (like Learn More) ===== */
+.container a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 16px;
+  background: linear-gradient(135deg, #7fb3ff, #b799ff);
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: transform 0.3s, box-shadow 0.3s;
+  font-size: 14px;
+}
+
+.container a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  background: linear-gradient(135deg, #5fa0ff, #9c7bff);
+}
+
+/* ===== Back to E-book Button (outside container) ===== */
+.back-to-ebook {
+  display: block;
+  width: 200px;
+  margin: 15px auto 30px auto; /* spacing below container, above footer */
+  padding: 12px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #7fb3ff, #b799ff);
+  color: white;
+  font-weight: bold;
+  border-radius: 10px;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+  font-size: 14px;
+}
+
+.back-to-ebook:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+  background: linear-gradient(135deg, #5fa0ff, #9c7bff);
+  color: #fff;
+}
+
+/* ===== Footer ===== */
+.footer {
+  background: linear-gradient(to right, #7fb3ff, #b799ff);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: auto; /* pushes footer to bottom */
+}

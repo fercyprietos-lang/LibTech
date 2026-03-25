@@ -1,0 +1,361 @@
+/* ===== Reset default spacing ===== */
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+}
+
+/* ===== Body style ===== */
+body{
+	font-family: Arial, Helvetica, sans-serif;
+	background: linear-gradient(135deg,#d9ecff,#e8d9ff);
+	line-height:1.6;
+	color:#333;
+}
+
+/* ===== Navigation bar ===== */
+.nav{
+	background: linear-gradient(to right,#7fb3ff,#b799ff);
+	padding:15px;
+	box-shadow:0 3px 8px rgba(0,0,0,0.15);
+}
+
+.nav ul{
+	list-style:none;
+	text-align:center;
+}
+
+.nav ul li{
+	display:inline;
+	margin:0 20px;
+}
+
+.nav ul li a{
+	color:white;
+	text-decoration:none;
+	font-weight:bold;
+	font-size:16px;
+}
+
+.nav ul li a:hover{
+	text-decoration:underline;
+}
+
+/* ===== Main container ===== */
+.container{
+	width:80%;
+	margin:40px auto;
+	background:white;
+	padding:30px;
+	border-radius:12px;
+	box-shadow:0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* Main title */
+.container h1{
+	text-align:center;
+	color:#6a5acd;
+	margin-bottom:30px;
+}
+
+/* ===== Genre containers ===== */
+.container h2{
+	background: linear-gradient(to right,#cfe6ff,#e5d6ff);
+	padding:10px;
+	border-radius:8px;
+	margin-top:30px;
+	color:#4a3fb3;
+}
+
+/* ===== Book grid cards ===== */
+.container ol{
+	display:grid;
+	grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+	gap:15px;
+	margin-top:15px;
+	list-style:none;
+	padding:0;
+}
+
+.container li{
+	background:#f8f9ff;
+	border:2px solid #d9d9ff;
+	padding:15px;
+	border-radius:10px;
+	box-shadow:0 4px 8px rgba(0,0,0,0.1);
+	transition:transform 0.2s;
+}
+
+/* Hover effect for cards */
+.container li:hover{
+	transform:translateY(-5px);
+}
+
+/* ===== Button style for book links ===== */
+.container a{
+	display:inline-block;
+	background: linear-gradient(135deg, #bfe4ff, #e3ccff);
+	color:#4a3fb3;
+	padding:8px 15px;
+	margin-top:5px;
+	border-radius:8px;
+	text-decoration:none;
+	font-weight:bold;
+	font-size:14px;
+	border:1px solid #cbb6ff;
+	transition:0.3s ease;
+}
+
+.container a:hover{
+	background: linear-gradient(135deg, #a6d8ff, #d5b3ff);
+	color:white;
+	transform:translateY(-2px);
+	box-shadow:0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* ===== Footer ===== */
+.footer{
+	background: linear-gradient(to right,#7fb3ff,#b799ff);
+	color:white;
+	text-align:center;
+	padding:15px;
+	margin-top:40px;
+}
+
+/* ===== Reset default spacing ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== Body ===== */
+body {
+  background: linear-gradient(135deg, #d9ecff, #e8d9ff); /* light blue → light purple */
+  line-height: 1.6;
+  color: #333;
+}
+
+/* ===== Navigation bar ===== */
+.nav {
+  background: linear-gradient(to right, #7fb3ff, #b799ff);
+  padding: 15px;
+  text-align: center;
+}
+
+.nav ul {
+  list-style: none;
+}
+
+.nav ul li {
+  display: inline-block;
+  margin: 0 20px;
+}
+
+.nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.nav ul li a:hover {
+  color: #c9e0ff; /* lighter blue hover */
+  text-decoration: underline;
+}
+
+/* ===== Main container ===== */
+.container {
+  width: 75%;
+  max-width: 900px;
+  margin: 40px auto;
+  background: #f5f7ff; /* light container background */
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Headings */
+.container h1 {
+  color: #6a5acd; /* purple */
+  margin-bottom: 15px;
+}
+
+.container p {
+  margin: 15px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+/* Genre label */
+.container p:first-of-type {
+  font-weight: bold;
+  color: #5f9cff; /* blue */
+}
+
+/* Image styling */
+.container img {
+  max-width: 100%;
+  height: auto;
+  margin: 20px 0;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Links / Buttons */
+.container a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #7fb3ff, #b799ff);
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.container a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  background: linear-gradient(135deg, #5fa0ff, #9c7bff);
+}
+
+/* Footer */
+.footer {
+  background: linear-gradient(to right, #7fb3ff, #b799ff);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* General Page Style */
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #dbeafe, #e9d5ff); /* light blue to light purple */
+}
+
+/* Navigation Bar */
+.nav{
+    background-color: #c7d2fe; /* soft purple-blue */
+    padding: 15px;
+}
+
+.nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.nav ul li{
+    display: inline;
+    margin: 0 20px;
+}
+
+.nav ul li a{
+    text-decoration: none;
+    font-size: 18px;
+    color: #4c1d95; /* dark purple */
+    font-weight: bold;
+}
+
+.nav ul li a:hover{
+    color: #2563eb; /* blue hover */
+}
+
+/* Main Container */
+.container{
+    background-color: white;
+    width: 70%;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Title */
+.container h1{
+    color: #4338ca;
+}
+
+/* Author Text */
+.container p{
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Image */
+.container img{
+    width: 60%;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+/* Links / Buttons */
+.container a{
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 18px;
+    text-decoration: none;
+    background-color: #a5b4fc; /* light purple */
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.container a:hover{
+    background-color: #60a5fa; /* light blue */
+}
+
+/* Footer */
+.footer{
+    text-align: center;
+    padding: 15px;
+    background-color: #c7d2fe;
+    color: #4c1d95;
+    margin-top: 40px;
+}
+
+
+/* ===== Back to E-book Button ===== */
+.back-to-ebook {
+  display: block;
+  width: 220px;
+  margin: 25px auto;
+  padding: 12px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #7fb3ff, #b799ff); /* light blue → light purple */
+  color: white;
+  font-weight: bold;
+  border-radius: 10px;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+}
+
+.back-to-ebook:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+  background: linear-gradient(135deg, #5fa0ff, #9c7bff); /* darker hover */
+  color: #fff;
+}
+
+
+/* Book cover image */
+.container img {
+  max-width: 180px;   /* keeps it smaller */
+  height: auto;       /* maintains aspect ratio */
+  margin: 20px auto;  /* centers with spacing */
+  display: block;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
